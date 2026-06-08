@@ -1,0 +1,76 @@
+﻿<Window
+    x:Class="LAboratorna_13.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Спрайт анімація — SpriteBoy"
+    Width="420"
+    Height="400"
+    ResizeMode="NoResize">
+
+    <Window.Background>
+        <SolidColorBrush Color="#1E1E1E" />
+    </Window.Background>
+
+    <Canvas>
+        <!--  Підпис  -->
+        <Label
+            Canvas.Left="10"
+            Canvas.Top="10"
+            Content="Оберіть напрямок:"
+            FontSize="14"
+            Foreground="White" />
+
+        <!--  Кнопки напрямку  -->
+        <Button
+            x:Name="BtnDown"
+            Canvas.Left="10"
+            Canvas.Top="42"
+            Width="90"
+            Height="32"
+            Click="BtnDown_Click"
+            Content="↓ Вниз" />
+        <Button
+            x:Name="BtnLeft"
+            Canvas.Left="107"
+            Canvas.Top="42"
+            Width="90"
+            Height="32"
+            Click="BtnLeft_Click"
+            Content="↑ Вверх" />
+        <Button
+            x:Name="BtnRight"
+            Canvas.Left="204"
+            Canvas.Top="42"
+            Width="90"
+            Height="32"
+            Click="BtnRight_Click"
+            Content="← Вліво" />
+        <Button
+            x:Name="BtnUp"
+            Canvas.Left="301"
+            Canvas.Top="42"
+            Width="90"
+            Height="32"
+            Click="BtnUp_Click"
+            Content="→ Вправо" />
+
+        <!--  Спрайт по центру, масштаб x4 (50*4=200, 66*4=264)  -->
+        <Image
+            x:Name="SpriteImage"
+            Canvas.Left="110"
+            Canvas.Top="90"
+            Width="180"
+            Height="272"
+            RenderOptions.BitmapScalingMode="NearestNeighbor" />
+
+        <!--  Кнопка Старт/Стоп  -->
+        <Button
+            x:Name="BtnToggle"
+            Canvas.Left="160"
+            Canvas.Top="335"
+            Width="100"
+            Height="34"
+            Click="BtnToggle_Click"
+            Content="⏸ Стоп" />
+    </Canvas>
+</Window>
